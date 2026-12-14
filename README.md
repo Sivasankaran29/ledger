@@ -34,3 +34,6 @@ New users cannot reach any data page or API until they finish a 6-step profile (
 - **Stocks:** tracking, indicators and your own alert rules only. No buy/sell recommendations; the advisor refuses them. Market data is free Yahoo data (may be delayed or blocked).
 - Insurance/asset-mix figures are rule-of-thumb education, not personal advice.
 - Auth is email + password (scrypt) with a signed cookie, not passkeys. Rate limiting is per server instance.
+
+---
+Deployed on Vercel; pushes to `main` deploy automatically.
